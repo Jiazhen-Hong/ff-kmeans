@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "A Geometric Approach to k-means Clustering"
+authors:
+  - family-names: Hong
+    given-names: Jiazhen
+  - family-names: Qian
+    given-names: Wei
+  - family-names: Chen
+    given-names: Yudong
+  - family-names: Zhang
+    given-names: Yuqian
+year: 2026
+doi: 10.1109/TKDE.2025.3616858
+url: "https://ieeexplore.ieee.org/document/11194164"
