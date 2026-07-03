@@ -1,20 +1,21 @@
-# ff-kmeans
+# A Geometric Approach to k-means Clustering
 
-This repository provides a compact Python implementation of Fission-Fusion k-means (FFkm), from the paper:
+**ff-kmeans** provides a compact Python implementation of Fission-Fusion k-means (FFkm).
 
-**A Geometric Approach to k-means Clustering**  
-Jiazhen Hong, Wei Qian, Yudong Chen, Yuqian Zhang
+**Publication:** Jiazhen Hong, Wei Qian, Yudong Chen, and Yuqian Zhang, "A Geometric Approach to k-Means Clustering," *IEEE Transactions on Knowledge and Data Engineering*, 38(3):1442-1453, March 2026.
 
-IEEE Transactions on Knowledge and Data Engineering, 38(3):1442-1453, 2026.
+**DOI:** [10.1109/TKDE.2025.3616858](https://doi.org/10.1109/TKDE.2025.3616858)
 
-FFkm improves a local k-means solution by detecting two types of local model mismatch:
+FFkm improves a local k-means solution by detecting two types of local model mismatch and correcting them through non-local operations:
 
 - **one-fit-many (OFM):** one fitted center covers multiple true clusters
 - **many-fit-one (MFO):** multiple fitted centers cover one true cluster
 
 Each FFkm iteration splits one OFM cluster, merges one MFO pair, and then runs a few Lloyd updates.
 
-![Fission-Fusion k-means](figures/ffkm.png)
+<p align="center">
+  <img src="figures/ffkm.png" alt="Fission-Fusion k-means" width="620">
+</p>
 
 ## Installation
 
